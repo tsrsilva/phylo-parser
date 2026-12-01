@@ -1,6 +1,7 @@
 # Phylo Parser: Ontology-Aware Phylogenetic Character Parser
 
 [![CI/CD Pipeline](https://github.com/tsrsilva/phylo-parser/actions/workflows/release.yml/badge.svg)](https://github.com/tsrsilva/phylo-parser/actions)
+[![DOI](https://zenodo.org/badge/github/1131062292.svg)](https://doi.org/10.5281/zenodo.24712464)
 
 A Python tool that automatically parses **phenotypic character lists** (TXT) and maps character components to bio-ontologies, producing structured CSV and JSON outputs suitable for **downstream semantic workflows**.
 
